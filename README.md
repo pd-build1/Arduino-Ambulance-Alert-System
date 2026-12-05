@@ -44,6 +44,7 @@ The system is activated using a push button. It alternates between two LEDs and 
 
  Actual Circuit
 ![Ambulance Project](./images/Image1.jpg)
+![Ambulance Project](./images/Image2.jpg)
 
 🎥 Project Demonstration
 See the demonstration video in the Video folder.
