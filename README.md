@@ -42,20 +42,19 @@ The system is activated using a push button. It alternates between two LEDs and 
 
 📷 Circuit Images
 
- Actual Circuit
-![Ambulance Project](images/breadboard-setup)
-![Ambulance Project](images/breadboard-setup-2)
+ ![Ambulance Project](images/breadboard-setup.jpg)
+![Ambulance Project](images/breadboard-setup-2.jpg)
 
 🎥 Project Demonstration
 
 ## 📸 Circuit & Tinkercad
 * **Tinkercad Circuit:** ![Tinkercad Circuit](images/tinkercad-circuit.png)
-* **Hardware Setup:** ![Breadboard Setup](images/breadboard-setup-1.jpg)
+* **Hardware Setup:** ![Breadboard Setup](images/breadboard-setup.jpg)
 
 ## 🎥 Working Demos
 * **Tinkercad Simulation:** [Watch Tinkercad Demo](Demo-Videos/tinkercad-demo.mp4)
 * **Real-Life Prototype:** [Watch Working Demo](Demo-Videos/Working-demo.mp4)
-
+  
 🚀 Future Improvements
 - Add a more realistic siren sound.
 - Implement button debouncing.
