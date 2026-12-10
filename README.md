@@ -43,8 +43,8 @@ The system is activated using a push button. It alternates between two LEDs and 
 📷 Circuit Images
 
  Actual Circuit
-![Ambulance Project](./images/Image1.jpg)
-![Ambulance Project](./images/Image2.jpg)
+![Ambulance Project](images/breadboard-setup)
+![Ambulance Project](images/breadboard-setup-2)
 
 🎥 Project Demonstration
 
