@@ -47,7 +47,9 @@ The system is activated using a push button. It alternates between two LEDs and 
 ![Ambulance Project](./images/Image2.jpg)
 
 🎥 Project Demonstration
-See the demonstration video in the Video folder.
+
+https://github.com/user-attachments/assets/c6487d48-cf7a-4f63-a30f-5137835b9f6f
+
 
 🚀 Future Improvements
 - Add a more realistic siren sound.
