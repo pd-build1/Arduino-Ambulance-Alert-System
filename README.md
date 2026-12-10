@@ -48,8 +48,13 @@ The system is activated using a push button. It alternates between two LEDs and 
 
 🎥 Project Demonstration
 
-https://github.com/user-attachments/assets/c6487d48-cf7a-4f63-a30f-5137835b9f6f
+## 📸 Circuit & Tinkercad
+* **Tinkercad Circuit:** ![Tinkercad Circuit](images/tinkercad-circuit.png)
+* **Hardware Setup:** ![Breadboard Setup](images/breadboard-setup-1.jpg)
 
+## 🎥 Working Demos
+* **Tinkercad Simulation:** [Watch Tinkercad Demo](Demo-Videos/tinkercad-demo.mp4)
+* **Real-Life Prototype:** [Watch Working Demo](Demo-Videos/working-demo.mp4)
 
 🚀 Future Improvements
 - Add a more realistic siren sound.
